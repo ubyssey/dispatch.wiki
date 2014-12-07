@@ -10,7 +10,7 @@ A WordPress site with modular components:
 - Photo Gallery
 
 ## Backend
-- Search Engine
+- [[Search Engine]]
   - design inspired by OS X Spotlight
   - fast and relevant results from posts, videos, images etc.
 - Related Content
