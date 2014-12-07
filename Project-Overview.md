@@ -1,0 +1,38 @@
+A WordPress site with modular components:
+
+## Frontend
+- Homepage
+- Article
+- Section
+- Static Page
+- Video
+- Breaking News
+- Photo Gallery
+
+## Backend
+- Search Engine
+  - design inspired by OS X Spotlight
+  - fast and relevant results from posts, videos, images etc.
+- Related Content
+  - could be in a series of related posts
+  - or based on category (News, Sports, etc.)
+  - or based on tags
+- Articles
+  - Priority/Importance
+- Analytics
+- Twitter Feed
+- Sports Feed & stats
+- YouTube Videos
+  - database of videos updated whenever we upload a new YouTube video (with title, URL, description pulled from YouTube API)
+- Comments
+  - Anonymous and Facebook
+- Images
+  - tags?
+- Snippets
+- Home/Section Management
+
+## General
+- Responsive Design
+- Plugin Modularity
+- AJAX API for posts, searching, etc.
+- Better caching and speed
