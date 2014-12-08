@@ -36,5 +36,5 @@ A WordPress site with modular components:
 ## General
 - Responsive Design
 - Plugin Modularity
-- AJAX API for posts, searching, etc.
+- [[AJAX API|API]] for posts, searching, etc.
 - Better caching and speed
