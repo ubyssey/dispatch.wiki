@@ -23,6 +23,7 @@ A WordPress site with modular components:
 - Analytics
 - Twitter Feed
 - Sports Feed & stats
+  - app/mobile site for editors to easily update scores etc in realtime or on location
 - YouTube Videos
   - database of videos updated whenever we upload a new YouTube video (with title, URL, description pulled from YouTube API)
 - Comments
