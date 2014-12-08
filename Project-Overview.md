@@ -7,6 +7,7 @@ A WordPress site with modular components:
 - Static Page
 - Video
 - Breaking News
+  - pages open a [socket connection (or fallback)](https://github.com/Automattic/engine.io) to server to listen for new content & emergency banners
 - Photo Gallery
 
 ## Backend
