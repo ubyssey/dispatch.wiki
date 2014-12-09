@@ -10,7 +10,7 @@ A WordPress site with modular components:
   - pages open a [socket connection (or fallback)](https://github.com/Automattic/engine.io) to server to listen for new content & emergency banners
 - Photo Gallery
 - Continuous Scroll
-  - absolutely make sure first page loads first, but make background requests for next few pages to pre-load (use [prefetch](https://medium.com/@luisvieira_gmr/html5-prefetch-1e54f6dda15d) where appropriate?)
+  - absolutely make sure [[first page loads first|Page Load Order]], but make background requests for next few pages to pre-load (use [prefetch](https://medium.com/@luisvieira_gmr/html5-prefetch-1e54f6dda15d) where appropriate?)
 
 ## Backend
 - [[Search Engine]]
