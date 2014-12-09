@@ -9,6 +9,8 @@ A WordPress site with modular components:
 - Breaking News
   - pages open a [socket connection (or fallback)](https://github.com/Automattic/engine.io) to server to listen for new content & emergency banners
 - Photo Gallery
+- Continuous Scroll
+  - absolutely make sure first page loads first, but make background requests for next few pages to pre-load
 
 ## Backend
 - [[Search Engine]]
