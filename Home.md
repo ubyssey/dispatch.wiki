@@ -35,6 +35,9 @@ A WordPress site with modular components:
 - Videos
 - Snippets
 - Home/Section Management
+- Production Management
+  - Articles
+  - Photos
 
 ## General
 - Responsive Design
