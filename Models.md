@@ -1,3 +1,14 @@
+### User
+Fields:
+  - id
+  - email
+  - password
+  - first_name
+  - last_name
+  - role
+  - created_on
+  - modified_on
+
 ### Article
 Fields:
   - id
