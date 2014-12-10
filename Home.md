@@ -44,9 +44,7 @@ A WordPress site with modular components:
     - Social Media Scheduling (via Hootsuite)
   - Photos
   - Accounts
-    - Roles (Section editor, photo editor, web editor, etc)
-  - Volunteers
-    - Assignments
+    - Roles (section editor, photo editor, volunteer, etc)
 
 ## General
 - Responsive Design
