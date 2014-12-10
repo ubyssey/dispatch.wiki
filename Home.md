@@ -32,6 +32,7 @@ A WordPress site with modular components:
   - Anonymous and Facebook
 - Images
   - tags?
+- Videos
 - Snippets
 - Home/Section Management
 
