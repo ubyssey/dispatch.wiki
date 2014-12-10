@@ -37,7 +37,16 @@ A WordPress site with modular components:
 - Home/Section Management
 - Production Management
   - Articles
+    - Edit Stages
+    - Contact Info (for photos, interviews)
+    - Photo Management
+    - Assets (interview transcripts, audio files)
+    - Social Media Scheduling (via Hootsuite)
   - Photos
+  - Accounts
+    - Roles (Section editor, photo editor, web editor, etc)
+  - Volunteers
+    - Assignments
 
 ## General
 - Responsive Design
