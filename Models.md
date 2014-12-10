@@ -5,6 +5,6 @@ Fields:
   - content
   - author
   - section
-  - date_created
-  - date_modified
-  - date_published
+  - created_on
+  - modified_on
+  - published_on
