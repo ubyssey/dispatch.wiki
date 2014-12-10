@@ -1,4 +1,4 @@
-### User
+### Article
 Fields:
   - id
   - headline
