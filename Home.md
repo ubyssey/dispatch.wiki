@@ -20,7 +20,7 @@ A WordPress site with modular components:
   - could be in a series of related posts
   - or based on category (News, Sports, etc.)
   - or based on tags
-- Articles
+- [[Articles]]
   - Priority/Importance
 - Analytics
 - Twitter Feed
