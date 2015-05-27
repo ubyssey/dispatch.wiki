@@ -16,3 +16,10 @@ Options:
 A collection of images.
 
 Options: ???
+
+## Pull quote 
+
+Larger text highlighting an important quote.
+
+Options: 
+- Options go here
