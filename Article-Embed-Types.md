@@ -25,10 +25,10 @@ Embedded video plays within the article.
 
 ## GIF
 
-GIF embedded within a post. 
+GIF embedded within a post.
 
 Options: 
-- Only play on hover?
+- Only play on hover? [Example](http://www.sbnation.com/college-football/2014/9/20/6674473/florida-state-clemson-game-2014-final-score-result)
 
 ## Audio
 
