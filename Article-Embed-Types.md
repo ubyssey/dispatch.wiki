@@ -52,3 +52,7 @@ A box highlighting relevant information in a story. Could include stats for spor
 Options: 
 - Alignment
 - Size
+
+## Stories on a landing page
+
+Embeds an image, headline and meta description of a post within a post. [Example from our current site](http://ubyssey.ca/features/sex-issue-sex-and-realtionships-at-university-932/)
