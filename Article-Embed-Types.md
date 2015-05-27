@@ -13,13 +13,42 @@ Options:
 
 ## Gallery
 
-A collection of images.
+A collection of images. Expands to fullscreen on click.
 
-Options: ???
+Options:
+- Image size?
+- Click through images within post?
+
+## Video
+
+Embedded video plays within the article.
+
+## GIF
+
+GIF embedded within a post. 
+
+Options: 
+- Only play on hover?
+
+## Audio
+
+Embedded audio clip of interview plays within the post when clicked.
+
+Options:
 
 ## Pull quote 
 
 Larger text highlighting an important quote.
 
 Options: 
-- Options go here
+- Alignment
+- Size
+- Attribution
+
+## Pull box
+
+A box highlighting relevant information in a story. Could include stats for sports, 'by the numbers' facts, bullet points.
+
+Options: 
+- Alignment
+- Size
