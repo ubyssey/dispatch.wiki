@@ -56,3 +56,7 @@ Options:
 ## Stories on a landing page
 
 Embeds an image, headline and meta description of a post within a post. [Example from our current site](http://ubyssey.ca/features/sex-issue-sex-and-realtionships-at-university-932/)
+
+## Document viewer?
+
+Allows embedding of scrollable PDF documents within a post. (Right now, we upload to Scribd and embed from there, but could be cool to do this through Dispatch.)
