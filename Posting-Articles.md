@@ -1,6 +1,6 @@
 # How to publish stories with Dispatch
 
-### Creating new article
+### Creating new articles
 New stories can be created by selecting "New Article" under Quick Actions on the Dispatch home page (requires later selecting the section to publish to), or by first selecting a section from the top menu, then clicking the "New Article" button in the top right corner. This will load the editing window.
 
 ### Editing the text of the article
