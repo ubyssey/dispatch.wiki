@@ -5,7 +5,7 @@ New stories can be created by selecting "New Article" under Quick Actions on the
 
 ### Editing the text of the article
 
-The actual text of the story goes in the big window under the headline. The text can be modified with the toolbar at the top of the window. What you see is what you get in the editor (i.e. bold text shows up as bold, rather than wrapped in <em></em>. The function of the icons (Bold, Italicize, Underline, H1, H2, H#, Bulleted list, Hyperlink) should be self-explanatory. 
+The actual text of the story goes in the big window under the headline. The text can be modified with the toolbar at the top of the window. What you see is what you get in the editor (i.e. bold text shows up as bold, rather than wrapped in tags. The function of the icons (Bold, Italicize, Underline, H1, H2, H#, Bulleted list, Hyperlink) should be self-explanatory. 
 
 ### Article embed types
 
