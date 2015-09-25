@@ -51,6 +51,6 @@ The following are required fields in order to save an article. Good to add these
 
 * Publish - makes the story live on our site! Once the story has been published, this button changes to "unpublish" which will take down the story.
 
-* Update - once a story is published, clicking update will publish any changes to the post. 
+* Update - saves changes to the draft of the post. Changes won't be live until "Publish" is clicked again
 
 
