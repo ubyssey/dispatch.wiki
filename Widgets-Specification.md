@@ -9,7 +9,7 @@ A zone is a pre-defined portion of the website that can support one or more widg
 ### Defining zones in your theme
 
 ```py
-# zones.py
+# your-theme/zones.py
 
 from dispatch.theme import theme_zone
 from dispatch.theme.zones import Zone
@@ -102,7 +102,7 @@ PATCH '/api/zones/{id}'
 ### Defining widgets in your theme
 
 ```py
-# widgets.py
+# your-theme/widgets.py
 
 from dispatch.theme import theme_widget
 from dispatch.theme.widgets import Widget, CharField
