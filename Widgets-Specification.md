@@ -6,6 +6,18 @@ Widgets are modular components that can be used throughout different parts of a 
 
 A zone is a pre-defined portion of the website that can support one or more widget types. Zones allow us to configure the placement of widgets throughout the site. A widget can be compatible with one or more zones.
 
+### Defining zones in your theme
+
+```py
+# zones.py
+
+from dispatch.themes import zones
+
+# Register your zones with dispatch
+zones.register('Zone 1', 'zone-1')
+zones.register('Zone 2', 'zone-2')
+```
+
 ### Using zones in templates
 
 A zone can be rendered in any template using the `zone` template tag like so:
@@ -79,6 +91,24 @@ PATCH '/api/zones/{id}'
 ```
 
 ## Widgets
+
+### Defining widgets in your theme
+
+```py
+# widgets.py
+
+from dispatch.theme.widgets import widgets, Widget, CharField
+
+class CustomWidget(Widget):
+  id = 'custom-widget'
+  name = 'Custom Widget'
+  template = 'widgets/custom-widget.html'
+
+  fields = [
+    ('title', CharField
+  ]
+  
+```
 
 ### Widgets API Spec
 
