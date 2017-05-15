@@ -11,11 +11,18 @@ A zone is a pre-defined portion of the website that can support one or more widg
 ```py
 # zones.py
 
-from dispatch.themes import zones
+from dispatch.theme import theme_zone
+from dispatch.theme.zones import Zone
 
-# Register your zones with dispatch
-zones.register('Zone 1', 'zone-1')
-zones.register('Zone 2', 'zone-2')
+@theme_zone
+class Zone1(Zone):
+  id = 'zone-1'
+  name = 'Zone 1'
+
+@theme_zone
+class Zone2(Zone):
+  id = 'zone-2'
+  name = 'Zone 2'
 ```
 
 ### Using zones in templates
@@ -97,17 +104,19 @@ PATCH '/api/zones/{id}'
 ```py
 # widgets.py
 
-from dispatch.theme.widgets import widgets, Widget, CharField
+from dispatch.theme import theme_widget
+from dispatch.theme.widgets import Widget, CharField
 
+@theme_widget
 class CustomWidget(Widget):
   id = 'custom-widget'
   name = 'Custom Widget'
   template = 'widgets/custom-widget.html'
+  zones = (Zone1,)
+ 
+  # Define fields
+  title = CharField()
 
-  fields = [
-    ('title', CharField
-  ]
-  
 ```
 
 ### Widgets API Spec
