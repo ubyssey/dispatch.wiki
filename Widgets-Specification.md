@@ -12,7 +12,7 @@ A zone is a pre-defined portion of the website that can support one or more widg
 # your-theme/zones.py
 
 from dispatch.theme import register
-from dispatch.theme.zones import Zone
+from dispatch.theme.widgets import Zone
 
 @register.zone
 class Zone1(Zone):
@@ -30,7 +30,7 @@ class Zone2(Zone):
 A zone can be rendered in any template using the `zone` template tag like so:
 
 ```django
-{% load zones %}
+{% load widgets %}
 
 ... 
 
