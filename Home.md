@@ -1,4 +1,3 @@
-A WordPress site with modular components:
 
 ## Frontend
 - Homepage
