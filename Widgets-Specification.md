@@ -105,7 +105,7 @@ PATCH '/api/zones/{id}'
 # your-theme/widgets.py
 
 from dispatch.theme import register
-from dispatch.theme.widgets import Widget,CharField
+from dispatch.theme.widgets import Widget
 from dispatch.theme.fields import CharField
 
 @register.widget
